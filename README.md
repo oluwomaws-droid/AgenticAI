@@ -10,7 +10,7 @@ Anyone curious about how AI agents actually work. You don't need ML experience. 
 
 ## What you'll build
 
-Starting from a single API call, you'll progressively layer on concepts until you have a fully autonomous agent that can reason through multi-step problems, call tools, and maintain conversation context — the same patterns used by tools like Kiro, GitHub Copilot, and enterprise AI assistants.
+Starting from a single API call, you'll progressively layer on concepts until you have a fully autonomous agent that can reason through multi-step problems, call tools, and maintain conversation context — the same patterns used by enterprise AI assistants.
 
 ## Prerequisites
 
@@ -45,7 +45,7 @@ Read the code, run it, tweak it. The comments are written to be read top-to-bott
 
 ## The big picture
 
-Every AI agent in the world — from simple chatbots to autonomous coding assistants — is built from the same five building blocks:
+AI agents — from simple chatbots to autonomous coding assistants — are built from the same five building blocks:
 
 ```
 ┌─────────────────────────────────────────────────┐
