@@ -37,7 +37,6 @@ You'll need AWS credentials configured with access to Amazon Bedrock (Claude). T
 Run them in order. Each script is self-contained with detailed comments explaining every concept:
 
 ```bash
-cd learn-agentic-ai
 python 01_basic_llm_call.py
 ```
 
